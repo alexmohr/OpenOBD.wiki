@@ -8,4 +8,4 @@ To add new supported pids the following must be implemented:
     * Currently this means returning a string containing a description later on this will be refactored into reading the values from a storage file
 * Add the command name to `configuration/pidConfig.json`
 * Add the command to `tests/setAll` to make sure it is available in the default simulation
-* Write a test 
+* Add a test to `tests/src/OBD/OBDHandlerTestsService1.cpp`
